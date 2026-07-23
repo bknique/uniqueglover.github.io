@@ -1,0 +1,125 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1"><title>Team Scorecard</title>
+<style>
+:root{--ink:#12233b;--blue:#0f6cbd;--teal:#1b9e93;--soft:#f4f8fc;--line:#d6e4f0;--muted:#5b6b7f;--green:#1b9e6a;--amber:#d98a1f;--red:#cc3b3b;}
+*{box-sizing:border-box}body{font-family:'Segoe UI',Arial,sans-serif;color:var(--ink);margin:0;background:#eef3f8;line-height:1.5}
+.wrap{max-width:1080px;margin:0 auto;background:#fff;min-height:100vh}
+header{background:linear-gradient(135deg,#0f6cbd,#1b9e93);color:#fff;padding:26px 40px 18px}
+header h1{margin:0;font-size:24px}header .sub{opacity:.95;font-size:14px;margin-top:4px}
+nav{display:flex;gap:4px;flex-wrap:wrap;background:#0d3d5f;padding:0 30px}
+nav a{color:#dbeaf5;text-decoration:none;font-size:13.5px;font-weight:600;padding:11px 14px;border-bottom:3px solid transparent}
+nav a:hover{color:#fff;border-bottom-color:#1b9e93;background:rgba(255,255,255,.06)}
+section{padding:18px 40px}
+h2{color:var(--blue);font-size:19px;border-bottom:2px solid var(--line);padding-bottom:6px;margin:18px 0 12px}
+h3{font-size:15px;margin:14px 0 6px}
+.banner{background:#fff7e6;border:1px solid #f0d9a8;border-radius:8px;padding:8px 14px;font-size:12.5px;color:#7a5b12;margin:14px 40px 0}
+.kpis{display:grid;grid-template-columns:repeat(4,1fr);gap:14px}
+.kpi{background:#fff;border:1px solid var(--line);border-top:4px solid var(--teal);border-radius:10px;padding:14px;text-align:center}
+.kpi .n{font-size:22px;font-weight:800;color:var(--blue)}.kpi .l{font-size:12px;color:var(--muted);margin-top:5px}
+table{border-collapse:collapse;width:100%;font-size:13px;margin:8px 0}
+th,td{border:1px solid var(--line);padding:7px 9px;text-align:left;vertical-align:middle}
+th{background:#eaf1f8;font-size:12px}
+.rag{display:inline-block;width:11px;height:11px;border-radius:50%;margin-right:5px;vertical-align:middle}
+.green{background:var(--green)}.amber{background:var(--amber)}.red{background:var(--red)}
+.bar{background:#e6eef6;border-radius:6px;height:9px;overflow:hidden;min-width:70px}
+.bar>span{display:block;height:100%;background:linear-gradient(90deg,#0f6cbd,#1b9e93)}
+.grid2{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+.card{background:var(--soft);border:1px solid var(--line);border-radius:10px;padding:14px 16px}
+.card h3{margin:0 0 8px;color:var(--blue)}
+.card ul{margin:0;padding-left:18px}.card li{margin:3px 0;font-size:13.5px}
+.pill{display:inline-block;background:#eaf1f8;border:1px solid var(--line);border-radius:20px;padding:2px 10px;font-size:11.5px;margin:2px}
+.loop{display:flex;gap:8px;flex-wrap:wrap;align-items:center;font-weight:700;color:var(--blue);font-size:15px;margin:6px 0}
+.loop span{background:#eaf6f4;border:1px solid var(--line);border-radius:8px;padding:6px 12px}
+.loop .ar{color:var(--teal)}
+footer{padding:16px 40px 28px;color:var(--muted);font-size:12px;border-top:1px solid var(--line);margin-top:12px}
+.f{color:#9aa7b5}
+@media(max-width:760px){.kpis,.grid2{grid-template-columns:1fr}}
+</style></head><body><div class="wrap">
+<header><h1>Team Scorecard</h1><div class="sub">Weekly business inspection · current-quarter leading indicators</div></header><nav>
+ <a href="index.html">Operating Model</a>
+ <a href="team-scorecard.html">Team Scorecard</a>
+ <a href="execution-board.html">Execution &amp; Blockers</a>
+ <a href="coaching-1on1.html">Coaching 1:1</a>
+</nav>
+<div class="banner">📋 <b>Representative sample</b> — illustrative data on a fictional Cloud &amp; AI team, to demonstrate the operating model and how I'd apply it. Not live figures.</div>
+
+<section>
+<h2>Weekly Business Inspection — team rollup</h2>
+<div class="kpis">
+ <div class="kpi"><div class="n">$11.08M</div><div class="l">Azure ACR pipeline (CQ)</div></div>
+ <div class="kpi"><div class="n">56%</div><div class="l">Weighted commit rate</div></div>
+ <div class="kpi"><div class="n">$4.36M</div><div class="l">AI &amp; App innovation pipe</div></div>
+ <div class="kpi"><div class="n">14</div><div class="l">Open blockers → air cover</div></div>
+</div>
+</section>
+<section>
+<h2>By Solution Engineer</h2>
+<p style="font-size:13px;color:var(--muted)">Sorted by ACR pipeline. RAG = overall execution health this cycle. I work the amber/red exceptions in the review; green gets a light touch.</p>
+<table>
+<tr><th>Solution Engineer</th><th>Azure ACR (CQ)</th><th>Commit rate</th><th>Migr. opps</th><th>AI/App pipe</th><th>Blockers</th></tr>
+<tr>
+<td><span class="rag green"></span><b>Priya Nair</b><br><span class="f">L65 · Shape-the-team</span></td>
+<td>$2.45M</td>
+<td><div class="bar"><span style="width:72%"></span></div><span class="f">72% committed</span></td>
+<td>6</td>
+<td>$880K</td>
+<td>⚠️ 1</td></tr><tr>
+<td><span class="rag green"></span><b>James Okafor</b><br><span class="f">L65 · Shape-the-team</span></td>
+<td>$2.12M</td>
+<td><div class="bar"><span style="width:65%"></span></div><span class="f">65% committed</span></td>
+<td>4</td>
+<td>$1.24M</td>
+<td>—</td></tr><tr>
+<td><span class="rag amber"></span><b>Marcus Webb</b><br><span class="f">L65 · Shape-the-team</span></td>
+<td>$1.78M</td>
+<td><div class="bar"><span style="width:48%"></span></div><span class="f">48% committed</span></td>
+<td>5</td>
+<td>$540K</td>
+<td>⚠️ 2</td></tr><tr>
+<td><span class="rag green"></span><b>Elena Sokolov</b><br><span class="f">L64 · Growing → Leading</span></td>
+<td>$1.54M</td>
+<td><div class="bar"><span style="width:61%"></span></div><span class="f">61% committed</span></td>
+<td>3</td>
+<td>$720K</td>
+<td>⚠️ 1</td></tr><tr>
+<td><span class="rag amber"></span><b>Sarah Kim</b><br><span class="f">L64 · Growing → Leading</span></td>
+<td>$1.18M</td>
+<td><div class="bar"><span style="width:39%"></span></div><span class="f">39% committed</span></td>
+<td>4</td>
+<td>$410K</td>
+<td>⚠️ 3</td></tr><tr>
+<td><span class="rag green"></span><b>David Chen</b><br><span class="f">L64 · Growing → Leading</span></td>
+<td>$980K</td>
+<td><div class="bar"><span style="width:55%"></span></div><span class="f">55% committed</span></td>
+<td>2</td>
+<td>$300K</td>
+<td>⚠️ 1</td></tr><tr>
+<td><span class="rag amber"></span><b>Aisha Rahman</b><br><span class="f">L63 · Establish</span></td>
+<td>$620K</td>
+<td><div class="bar"><span style="width:44%"></span></div><span class="f">44% committed</span></td>
+<td>2</td>
+<td>$180K</td>
+<td>⚠️ 2</td></tr><tr>
+<td><span class="rag red"></span><b>Tom Bianchi</b><br><span class="f">L63 · Establish</span></td>
+<td>$410K</td>
+<td><div class="bar"><span style="width:22%"></span></div><span class="f">22% committed</span></td>
+<td>1</td>
+<td>$90K</td>
+<td>⚠️ 4</td></tr>
+</table>
+<div class="grid2" style="margin-top:14px">
+ <div class="card"><h3>What the review surfaces</h3><ul>
+  <li><b>Tom Bianchi (red):</b> commit rate 22% + 4 blockers → dedicated triage + pairing with a senior SE.</li>
+  <li><b>Sarah Kim (amber):</b> strong pipe, low commit (39%) → milestone-hygiene coaching.</li>
+  <li><b>Priya / James (green):</b> stretch to lead a team play; represent the practice.</li>
+ </ul></div>
+ <div class="card"><h3>How it feeds the ROB</h3><ul>
+  <li>Team ACR rollup → leadership forecast (Week: Consumption).</li>
+  <li>Blocker queue → escalations I own for air cover.</li>
+  <li>Whitespace + commit gap → next-cycle priorities.</li>
+ </ul></div>
+</div>
+</section>
+
+<footer>Manager Operating Model — sample pack prepared to illustrate approach for the Cloud &amp; AI Solution Engineer Manager role. Data is representative, not actual.</footer>
+</div></body></html>

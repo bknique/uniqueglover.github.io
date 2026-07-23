@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="en-US" dir="ltr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Biweekly Coaching 1:1 — Worked Example</title>
+  <meta name="color-scheme" content="light">
+  <style>
+    :root {
+      --color-bg: #ffffff; --color-fg: #111827;
+      --color-muted: #6b7280; --color-accent: #2563eb;
+      --color-border: #e5e7eb;
+      color-scheme: light;
+      --space: 1rem;
+      --max-width: 56rem;
+    }
+    /* Off-preview viewers on a dark OS get dark colors via this query. The
+       preview shim overrides documentElement.style.colorScheme directly and
+       does not consult the media query, so this is preview-inert. */
+    @media (prefers-color-scheme: dark) {
+      :root {
+        --color-bg: #0b1220; --color-fg: #f3f4f6;
+        --color-muted: #9ca3af; --color-accent: #60a5fa;
+        --color-border: #1f2937;
+      }
+    }
+    * { box-sizing: border-box; }
+    html, body { margin: 0; padding: 0; }
+    body {
+      background: var(--color-bg);
+      color: var(--color-fg);
+      font-family: -apple-system, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+      line-height: 1.6;
+      text-align: start;
+    }
+    .page {
+      max-width: var(--max-width);
+      margin-inline: auto;
+      padding-block: calc(var(--space) * 2);
+      padding-inline: var(--space);
+    }
+    h1, h2, h3 { line-height: 1.25; }
+    a { color: var(--color-accent); }
+    .muted { color: var(--color-muted); }
+    hr { border: 0; border-block-start: 1px solid var(--color-border); margin-block: var(--space); }
+    table { border-collapse: collapse; width: 100%; }
+    th, td {
+      text-align: start;
+      padding: 0.5rem 0.75rem;
+      border-block-end: 1px solid var(--color-border);
+    }
+    th { color: var(--color-muted); font-weight: 600; }
+    @media print {
+      :root {
+        --color-bg: #fff; --color-fg: #000;
+        --color-muted: #555; --color-border: #999;
+      }
+      @page { margin: 0.75in; }
+      tr, td, th { page-break-inside: avoid; }
+      .no-print { display: none !important; }
+    }
+  </style>
+</head>
+<body>
+  <main class="page">
+  <header>
+    <h1>Biweekly Coaching 1:1 — Worked Example</h1>
+<p class="muted">Caroline Yoon · L63 (Establish) · Cohort 1 · 45 min biweekly · This session: B — Growth</p>    <p class="muted">
+Prepared by Cowork for Unique Glover &middot; 2026-07-23  ·  ILLUSTRATIVE sample data — not live figures    </p>
+  </header>
+  <hr>
+  <section>
+    <h2>How to read this</h2>
+<p>This is the standing 1:1 page reused every session — one page per direct report. The manager and IC both pre-fill it 48 hours ahead (IC: wins, blockers, asks; SEM: the scorecard pre-read, coaching focus, air-cover). The operational-rigor spine is inspected every session; the deep-dive alternates Craft (odd cycles) and Growth (even cycles). Numbers below are illustrative placeholders to show the shape.</p>    <ul>
+<li>Cadence: 45 min, every 2 weeks. Separate from the Tuesday LT forecast ROB.</li><li>Structure: Connect (5) -&gt; Operational spine (12) -&gt; Deep-dive (23) -&gt; Commit &amp; air cover (5).</li><li>Growth arc for L63 = Establish (fundamentals, situational fluency, reliable independent execution).</li>    </ul>
+  </section>
+  <section>
+    <h2>① Connect — 5 min</h2>
+<p>Human first. Pulse check, and one win to celebrate.</p>    <ul>
+<li>Pulse / how are you, really: ______</li><li>Win to celebrate: ______</li>    </ul>
+  </section>
+  <section>
+    <h2>② Operational Rigor Spine — 12 min  (leading indicators, current quarter — NOT the forecast call)</h2>
+<p>Confirm the pre-read and work the exceptions. All three accountability metrics, every session.</p>    <table>
+      <thead><tr><th>Metric (weight)</th><th>Current-quarter inspection</th><th>This session (sample)</th><th>Action / air cover</th></tr></thead>
+      <tbody>
+        <tr><td>Security Billed (50%)</td><td>Committed-At-Risk (protect) + Upside (convert); Renewals, Anniversaries, Mid-term Reviews</td><td>2 Upside opps unworked; 1 renewal at risk</td><td>SEM to intro exec sponsor on renewal</td></tr>
+        <tr><td>Security ACR — Sentinel + DfC (35%)</td><td>ACR Pipeline, Business Review, Uncommitted Milestones Due In Quarter</td><td>3 uncommitted milestones due this Q; 1 blocked (capacity)</td><td>Escalate capacity blocker</td></tr>
+        <tr><td>Security + Data Sec Usage (15%)</td><td>Adoption progression; revenue at risk</td><td>1 account Copilot-heavy, Purview lagging</td><td>Plan Purview attach play</td></tr>
+        <tr><td>Blockers needing air cover</td><td>The escalation queue</td><td>Capacity on Sentinel Datalake</td><td>SEM owns escalation</td></tr>
+      </tbody>
+    </table>
+  </section>
+  <section>
+    <h2>③ Deep-Dive — 23 min  ·  This cycle: Session B — Growth &amp; Career (L63 · Establish)</h2>
+<p>Alternates each cycle. This session is Growth; next will be Craft (a live account: customer conversation -&gt; technical proof -&gt; MCEM/partner orchestration).</p>    <ul>
+<li>RSG role-success signal in focus: consultative-mindset practice on live discovery.</li><li>Skilling-plan progress: L300 Consultative Mindset vILT scheduled; Security Roadshow pending.</li><li>Establish goal + evidence: two end-to-end milestones driven independently this quarter.</li><li>Situational-fluency rep: role-play the Ford capacity-blocker escalation conversation.</li>    </ul>
+  </section>
+  <section>
+    <h2>④ Commit &amp; Air Cover — 5 min</h2>
+<p>Recap decisions, confirm actions with owners, and name what the manager will go unblock.</p>    <ul>
+<li>Decisions: ______</li><li>New actions -&gt; add to Rolling table below</li><li>What I (SEM) will unblock for you: exec intro on the at-risk renewal</li><li>Next session: Craft · date ______</li>    </ul>
+  </section>
+  <section>
+    <h2>Rolling Action Items  (reviewed FIRST each session, carried until closed)</h2>
+<p>The accountability spine between sessions — this is what a task-capable tool keeps live.</p>    <table>
+      <thead><tr><th>#</th><th>Action</th><th>Owner</th><th>Opened</th><th>Due</th><th>Status</th></tr></thead>
+      <tbody>
+        <tr><td>1</td><td>Work 2 Upside opps to Committed</td><td>Caroline</td><td>Jul 23</td><td>Aug 06</td><td>Open</td></tr>
+        <tr><td>2</td><td>Escalate Sentinel Datalake capacity blocker</td><td>Unique</td><td>Jul 23</td><td>Jul 25</td><td>Open</td></tr>
+        <tr><td>3</td><td>Book L300 Consultative Mindset vILT</td><td>Caroline</td><td>Jul 23</td><td>Aug 01</td><td>Open</td></tr>
+      </tbody>
+    </table>
+  </section>
+  <section>
+    <h2>Tooling fit — OneNote vs Loop vs Copilot Notebooks (for THIS 1:1 use)</h2>
+<p>Scored for the specific needs of these 1:1s: a reusable structured page, live two-way pre-fill by IC and SEM, a rolling action table with owners/dates, in-meeting embedding, and AI prep across sessions.</p>    <table>
+      <thead><tr><th>Need</th><th>OneNote</th><th>Loop</th><th>Copilot Notebooks</th></tr></thead>
+      <tbody>
+        <tr><td>Reusable structured page (per SE)</td><td>Strong</td><td>Strong</td><td>Loose — curated sources, not a form</td></tr>
+        <tr><td>Live two-way co-edit (IC + SEM pre-fill)</td><td>Works</td><td>Best — live components</td><td>Not its strength</td></tr>
+        <tr><td>Rolling action items w/ owners + dates</td><td>Via To Do</td><td>Native task component</td><td>No task engine</td></tr>
+        <tr><td>Embeds in the Teams meeting / chat</td><td>Partial</td><td>Yes</td><td>No</td></tr>
+        <tr><td>AI prep + cross-session synthesis</td><td>Copilot over notes</td><td>Copilot in Loop</td><td>Best — grounds on your sources</td></tr>
+        <tr><td>IC familiarity today</td><td>High</td><td>Ramping</td><td>Newer</td></tr>
+      </tbody>
+    </table>
+  </section>
+  <section>
+    <h2>Recommendation</h2>
+<p>Use Loop as the system of record and Copilot Notebooks as the prep layer on top.</p>    <ul>
+<li>Loop = system of record: this exact page as a per-SE Loop page — structured template + live task table + embeds in the recurring meeting so IC and SEM both drive it live.</li><li>Copilot Notebook = prep engine: point one Notebook (per SE, or one team notebook) at the SE&#39;s Loop pages + their milestone/pipeline data. Ask it to summarize the last 3 sessions, surface recurring themes, and draft this cycle&#39;s coaching focus.</li><li>If you&#39;d rather keep ICs on familiar ground, swap Loop -&gt; OneNote; the Notebook prep layer works the same.</li><li>Why not Copilot Notebooks as the primary surface: it grounds and synthesizes over sources but does not own a structured, co-edited page with live checkboxes or a rolling action table — exactly where the ROB accountability lives.</li>    </ul>
+  </section>
+  </main>
+</body>
+</html>

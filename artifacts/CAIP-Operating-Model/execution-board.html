@@ -1,0 +1,61 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1"><title>Execution &amp;amp; Blockers</title>
+<style>
+:root{--ink:#12233b;--blue:#0f6cbd;--teal:#1b9e93;--soft:#f4f8fc;--line:#d6e4f0;--muted:#5b6b7f;--green:#1b9e6a;--amber:#d98a1f;--red:#cc3b3b;}
+*{box-sizing:border-box}body{font-family:'Segoe UI',Arial,sans-serif;color:var(--ink);margin:0;background:#eef3f8;line-height:1.5}
+.wrap{max-width:1080px;margin:0 auto;background:#fff;min-height:100vh}
+header{background:linear-gradient(135deg,#0f6cbd,#1b9e93);color:#fff;padding:26px 40px 18px}
+header h1{margin:0;font-size:24px}header .sub{opacity:.95;font-size:14px;margin-top:4px}
+nav{display:flex;gap:4px;flex-wrap:wrap;background:#0d3d5f;padding:0 30px}
+nav a{color:#dbeaf5;text-decoration:none;font-size:13.5px;font-weight:600;padding:11px 14px;border-bottom:3px solid transparent}
+nav a:hover{color:#fff;border-bottom-color:#1b9e93;background:rgba(255,255,255,.06)}
+section{padding:18px 40px}
+h2{color:var(--blue);font-size:19px;border-bottom:2px solid var(--line);padding-bottom:6px;margin:18px 0 12px}
+h3{font-size:15px;margin:14px 0 6px}
+.banner{background:#fff7e6;border:1px solid #f0d9a8;border-radius:8px;padding:8px 14px;font-size:12.5px;color:#7a5b12;margin:14px 40px 0}
+.kpis{display:grid;grid-template-columns:repeat(4,1fr);gap:14px}
+.kpi{background:#fff;border:1px solid var(--line);border-top:4px solid var(--teal);border-radius:10px;padding:14px;text-align:center}
+.kpi .n{font-size:22px;font-weight:800;color:var(--blue)}.kpi .l{font-size:12px;color:var(--muted);margin-top:5px}
+table{border-collapse:collapse;width:100%;font-size:13px;margin:8px 0}
+th,td{border:1px solid var(--line);padding:7px 9px;text-align:left;vertical-align:middle}
+th{background:#eaf1f8;font-size:12px}
+.rag{display:inline-block;width:11px;height:11px;border-radius:50%;margin-right:5px;vertical-align:middle}
+.green{background:var(--green)}.amber{background:var(--amber)}.red{background:var(--red)}
+.bar{background:#e6eef6;border-radius:6px;height:9px;overflow:hidden;min-width:70px}
+.bar>span{display:block;height:100%;background:linear-gradient(90deg,#0f6cbd,#1b9e93)}
+.grid2{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+.card{background:var(--soft);border:1px solid var(--line);border-radius:10px;padding:14px 16px}
+.card h3{margin:0 0 8px;color:var(--blue)}
+.card ul{margin:0;padding-left:18px}.card li{margin:3px 0;font-size:13.5px}
+.pill{display:inline-block;background:#eaf1f8;border:1px solid var(--line);border-radius:20px;padding:2px 10px;font-size:11.5px;margin:2px}
+.loop{display:flex;gap:8px;flex-wrap:wrap;align-items:center;font-weight:700;color:var(--blue);font-size:15px;margin:6px 0}
+.loop span{background:#eaf6f4;border:1px solid var(--line);border-radius:8px;padding:6px 12px}
+.loop .ar{color:var(--teal)}
+footer{padding:16px 40px 28px;color:var(--muted);font-size:12px;border-top:1px solid var(--line);margin-top:12px}
+.f{color:#9aa7b5}
+@media(max-width:760px){.kpis,.grid2{grid-template-columns:1fr}}
+</style></head><body><div class="wrap">
+<header><h1>Execution &amp; Blockers</h1><div class="sub">Exception plays · blocker triage with owner/date accountability</div></header><nav>
+ <a href="index.html">Operating Model</a>
+ <a href="team-scorecard.html">Team Scorecard</a>
+ <a href="execution-board.html">Execution &amp; Blockers</a>
+ <a href="coaching-1on1.html">Coaching 1:1</a>
+</nav>
+<div class="banner">📋 <b>Representative sample</b> — illustrative data on a fictional Cloud &amp; AI team, to demonstrate the operating model and how I'd apply it. Not live figures.</div>
+
+<section>
+<h2>Execution: the exception plays I run</h2>
+<p>Rather than review every opportunity, I surface named-account exceptions where a specific play applies — the highest-leverage coaching and pipeline moves.</p>
+<div class="card" style="margin-bottom:12px"><h3>Migrations without a landing-zone security baseline</h3><p style="font-size:13px;color:var(--muted);margin:0 0 6px">Infra migration opps in flight with no governed landing zone → risk + whitespace</p><span class="pill">Contoso Mfg — $420K</span><span class="pill">Fabrikam — $260K</span><span class="pill">Northwind — $180K</span></div><div class="card" style="margin-bottom:12px"><h3>Copilot deployed without governed data</h3><p style="font-size:13px;color:var(--muted);margin:0 0 6px">AI adoption moving but Purview/data-governance lagging → exposure + stalled scale</p><span class="pill">Litware — 4,200 seats</span><span class="pill">Adventure Works — 1,800 seats</span></div><div class="card" style="margin-bottom:12px"><h3>AI apps without a consumption path</h3><p style="font-size:13px;color:var(--muted);margin:0 0 6px">App-innovation POCs with no Azure consumption plan → invisible to ACR</p><span class="pill">Tailspin — POC stage</span><span class="pill">Wingtip — pilot</span></div><div class="card" style="margin-bottom:12px"><h3>Stalled Stage-2 opportunities</h3><p style="font-size:13px;color:var(--muted);margin:0 0 6px">Opps >60 days in stage → velocity intervention</p><span class="pill">Proseware — 74d</span><span class="pill">Graphic Design Inst — 88d</span></div>
+</section>
+<section>
+<h2>Blocker triage — with owners &amp; dates</h2>
+<p style="font-size:13px;color:var(--muted)">Every blocker gets an owner, an action, and a date. The ones needing my air cover, I own personally.</p>
+<table>
+<tr><th>Account</th><th>Blocker</th><th>Owner</th><th>Action</th><th>Due</th><th>Status</th></tr>
+<tr><td><b>Northwind</b></td><td>Azure capacity — region quota for AI workloads</td><td>David Chen</td><td>Escalate to Azure capacity team</td><td>Jul 30</td><td>open</td></tr><tr><td><b>Litware</b></td><td>Data-governance sign-off blocking Copilot scale</td><td>Sarah Kim</td><td>Loop CSA + Purview specialist</td><td>Jul 28</td><td>in progress</td></tr><tr><td><b>Proseware</b></td><td>Technical decision-maker unavailable</td><td>Tom Bianchi</td><td>Exec sponsor intro (me)</td><td>Jul 25</td><td>open</td></tr>
+</table>
+</section>
+
+<footer>Manager Operating Model — sample pack prepared to illustrate approach for the Cloud &amp; AI Solution Engineer Manager role. Data is representative, not actual.</footer>
+</div></body></html>
