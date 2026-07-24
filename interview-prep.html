@@ -1,0 +1,180 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Unique Glover | Interview Preparedness Pack</title>
+  <script>
+    (() => {
+      const param = new URLSearchParams(window.location.search).get("scoutTheme");
+      const theme =
+        param || (window.matchMedia("(prefers-color-scheme: dark)").matches ? "dark" : "light");
+      document.documentElement.setAttribute("data-theme", theme);
+    })();
+  </script>
+  <style>
+    :root {
+      color-scheme: light;
+      --cp-bg: #f7f4ef;
+      --cp-bg-elevated: #fcfbf8;
+      --cp-surface: #ffffff;
+      --cp-border: #dedede;
+      --cp-text: #242424;
+      --cp-text-muted: #5c5c5c;
+      --cp-text-soft: #6f6f6f;
+      --cp-accent: #b11f4b;
+      --cp-accent-hover: #9a1a41;
+      --cp-accent-fg: #ffffff;
+      --cp-link: #0078d4;
+      --cp-highlight: rgba(177, 31, 75, 0.12);
+    }
+    html[data-theme="dark"] {
+      color-scheme: dark;
+      --cp-bg: #3d3b3a;
+      --cp-bg-elevated: #343231;
+      --cp-surface: #292929;
+      --cp-border: #474747;
+      --cp-text: #dedede;
+      --cp-text-muted: #919191;
+      --cp-text-soft: #b0b0b0;
+      --cp-accent: #fd8ea1;
+      --cp-accent-hover: #fb7b91;
+      --cp-accent-fg: #1a1a1a;
+      --cp-link: #4da6ff;
+      --cp-highlight: rgba(253, 142, 161, 0.12);
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: "Segoe UI", Aptos, Calibri, -apple-system, BlinkMacSystemFont, sans-serif;
+      background: var(--cp-bg);
+      color: var(--cp-text);
+      line-height: 1.5;
+    }
+    .shell {
+      max-width: 980px;
+      margin: 0 auto;
+      min-height: 100vh;
+      background: var(--cp-bg-elevated);
+      border-left: 1px solid var(--cp-border);
+      border-right: 1px solid var(--cp-border);
+    }
+    header {
+      padding: 1.7rem 1.4rem 1rem;
+      border-bottom: 1px solid var(--cp-border);
+    }
+    h1 { margin: 0 0 0.35rem; font-size: clamp(1.4rem, 2.6vw, 2.1rem); }
+    .muted { color: var(--cp-text-muted); }
+    section { padding: 1rem 1.4rem; }
+    .card {
+      background: var(--cp-surface);
+      border: 1px solid var(--cp-border);
+      border-radius: 14px;
+      padding: 1rem;
+      margin-bottom: 0.8rem;
+    }
+    h2 { margin: 0 0 0.6rem; font-size: 1.1rem; }
+    .list { margin: 0.35rem 0 0; padding-left: 1.1rem; }
+    .list li { margin: 0.24rem 0; }
+    .cta {
+      display: inline-block;
+      text-decoration: none;
+      margin-top: 0.45rem;
+      border-radius: 0.625rem;
+      padding: 0.42rem 0.7rem;
+      border: 1px solid var(--cp-accent);
+      background: var(--cp-accent);
+      color: var(--cp-accent-fg);
+      font-weight: 600;
+      font-size: 0.9rem;
+    }
+    .cta:hover { background: var(--cp-accent-hover); border-color: var(--cp-accent-hover); }
+    .cta.secondary {
+      background: var(--cp-surface);
+      color: var(--cp-accent);
+    }
+    .accent {
+      background: var(--cp-highlight);
+      border: 1px solid var(--cp-border);
+      border-radius: 10px;
+      padding: 0.7rem;
+      font-size: 0.92rem;
+    }
+  </style>
+</head>
+<body>
+  <div class="shell">
+    <header>
+      <h1>Interview Preparedness Pack</h1>
+      <p class="muted">
+        Dedicated prep page for speaking notes, practice flow, and downloadable interview narrative assets.
+      </p>
+      <a class="cta secondary" href="index.html">Back to Main Interview Package</a>
+    </header>
+
+    <section>
+      <div class="card" id="leadership-philosophy">
+        <h2>Leadership philosophy (from walking deck)</h2>
+        <ul class="list muted">
+          <li>Build a high-performance team with a repeatable operating discipline.</li>
+          <li>Run weekly business rhythm and bi-weekly 1:1 coaching for accountability and growth.</li>
+          <li>Hold forecast and book-of-business quality to technical evidence standards.</li>
+          <li>Lead with practical execution: whiteboards, assessments, POCs, and demos.</li>
+          <li>Develop people while delivering outcomes; coaching and execution reinforce each other.</li>
+        </ul>
+      </div>
+
+      <div class="card" id="plan-30-60-90">
+        <h2>30-60-90 day plan</h2>
+        <h3>First 30 days</h3>
+        <ul class="list muted">
+          <li>Confirm role clarity and FY27 motion expectations by team segment.</li>
+          <li>Baseline execution quality: stage discipline, handoffs, and blocker cycle time.</li>
+          <li>Stand up weekly inspection and bi-weekly coaching cadence.</li>
+        </ul>
+        <h3>Days 31-60</h3>
+        <ul class="list muted">
+          <li>Tighten conversion gates and handoff quality standards.</li>
+          <li>Launch targeted coaching plans from live-deal observations and pattern gaps.</li>
+          <li>Improve cross-role orchestration with explicit stage triggers.</li>
+        </ul>
+        <h3>Days 61-90</h3>
+        <ul class="list muted">
+          <li>Scale repeatable motion patterns across priority conversations.</li>
+          <li>Raise readiness with role-aligned capability sprints.</li>
+          <li>Publish measurable gains in conversion pace and execution quality.</li>
+        </ul>
+      </div>
+
+      <div class="card">
+        <h2>What to rehearse</h2>
+        <ul class="list muted">
+          <li>90-second opener: why this role, why now, why you.</li>
+          <li>Two STAR stories: operating model build and blocker recovery.</li>
+          <li>30/60/90 priorities with measurable behavior changes by day 90.</li>
+          <li>One concise answer on MCEM orchestration and technical-proof quality gates.</li>
+        </ul>
+      </div>
+
+      <div class="card">
+        <h2>Day-of interview flow</h2>
+        <ul class="list muted">
+          <li>Lead with business outcomes and customer decision velocity.</li>
+          <li>Anchor each answer in one manager mechanism you run weekly.</li>
+          <li>Close with execution + coaching reinforcement as your scale pattern.</li>
+        </ul>
+        <p class="accent">
+          Keep answers tight: context, action, measured result, and how you would port it into the Cloud &amp; AI SEM environment.
+        </p>
+      </div>
+
+      <div class="card">
+        <h2>Prep assets</h2>
+        <a class="cta" href="artifacts/CAIP_SEM_Interview_Artifact_v2.md">Interview Artifact (Markdown)</a>
+        <a class="cta" href="artifacts/Operating-Model-Executive-Summary.pdf">Executive Summary (PDF)</a>
+        <a class="cta secondary" href="artifacts/Operating-Model-Executive-Summary.docx">Executive Summary (DOCX)</a>
+      </div>
+    </section>
+  </div>
+</body>
+</html>
